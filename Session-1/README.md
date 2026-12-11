@@ -1,8 +1,8 @@
-# Week 1 – Big Data and Apache Spark
+# Session 1 – Big Data and Apache Spark [28th Nov 2026 | 4:00 PM]
 
 ## About This Session
 
-This folder contains my notes and solved assignment from Week 1 of my Data Engineering training.
+This folder contains my notes and solved assignment from Session 1 of my Data Engineering training.
 
 In this session, I learned the fundamentals of Big Data, Hadoop, Apache Spark, different data storage systems and Medallion Architecture.
 
@@ -60,10 +60,9 @@ In this session, I learned the fundamentals of Big Data, Hadoop, Apache Spark, d
 
 | File | Description |
 |---|---|
-| `Week_1_Big_Data_and_Spark_Notes.pdf` | Notes covering the concepts learned in the session. |
-| `Week_1_Assignment_Solutions.pdf` | Solved MCQs with short explanations for each answer. |
+| `Session_1_Big_Data_and_Spark_Notes.pdf` | Notes covering the concepts learned in this session. |
+| `Session_1_Assignment_Solutions.pdf` | Solved MCQs with short explanations for each answer. |
 
 ## Learning Outcome
 
 Through this session, I understood how large amounts of data are stored, processed and managed using Hadoop and Spark. I also learned how Spark distributes processing tasks and how data moves through different layers in a modern data engineering pipeline.
-
